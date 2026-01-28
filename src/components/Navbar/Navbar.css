@@ -1,0 +1,89 @@
+/*Nvigation  Bar er CSS*/
+.navbar {
+  background-color: #0f172a; 
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+/* alert bg r css*/
+.alert-banner {
+  background-color: #dc2626; 
+  padding: 5px 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+/*nav er container er css*/
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 64px;
+  padding: 0 20px;
+}
+/*text-logo r css*/
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+}
+/* Span er under e css for Resque */
+.logo-red {
+  color: #ef4444;
+}
+
+/*links er css*/
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ef4444;
+}
+/*sos button er bg css*/
+.sos-button {
+  background-color: #dc2626;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.nav-sos-btn {
+  background-color: #dc2626;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-sos-btn:hover {
+  background-color: #991b1b;
+  transform: translateY(-2px);
+}
+
+/*button animation*/
+.sos-button:active {
+  transform: scale(0.98);
+}
+
+.nav-sos-btn:active {
+  transform: scale(0.98);
+}
