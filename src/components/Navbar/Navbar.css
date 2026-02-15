@@ -31,7 +31,7 @@
 }
 /* Span er under e css for Resque */
 .logo-red {
-  color: #ef4444;
+  color: #24a017;
 }
 
 /*links er css*/
@@ -86,4 +86,27 @@
 
 .nav-sos-btn:active {
   transform: scale(0.98);
+}
+
+/* Emergency status indicator */
+.emergency-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  background-color: rgba(239, 68, 68, 0.1);
+  border-radius: 20px;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.emergency-count {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fecaca;
+  white-space: nowrap;
+}
+
+.nav-container:hover{
+  color: aqua;
+  font-size: 30px;
 }

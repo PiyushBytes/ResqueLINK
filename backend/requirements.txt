@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+sqlalchemy
+geoalchemy2
+asyncpg
+psycopg2-binary
+pydantic
+pydantic-settings
+greenlet
+shapely
